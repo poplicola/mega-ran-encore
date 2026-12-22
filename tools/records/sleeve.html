@@ -1,0 +1,103 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boss Cuts • Mega Ran in Language Arts • Fourfold</title>
+<!-- @licenses@ -->
+<style>
+@font-face{font-family:poster;src:url('@barlowcondensed@')}
+@font-face{font-family:bits;src:url('@silkscreen@')}
+*{box-sizing:border-box}
+:root{--gold:#ffd052;--red:#ff6045;--black:#151124;--bone:#fff2d8;--cut:#ff9956}
+body{background:var(--black);background-image:radial-gradient(#352841 1px,transparent 1px);background-size:12px 12px;color:var(--bone);font:16px/1.42 system-ui;margin:0;padding:24px 5vw;min-height:100svh;display:grid;place-content:center}
+main{width:min(90vw,1060px)}
+header,footer,.links,button,.band{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer,.tag,.band,.disc b{font:15px/1.3 bits}
+header,footer{padding:16px 0;flex-wrap:wrap}
+header{border-bottom:2px solid #684751}
+footer{border-top:2px solid #684751;color:#d8bed2;font-size:13px}
+a{color:var(--gold);text-underline-offset:4px}
+article{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;margin:40px 0}
+figure{margin:0;aspect-ratio:1;position:relative;background:var(--cut);transform:rotate(-3deg);box-shadow:-8px 9px var(--red);color:var(--black);isolation:isolate;container-type:inline-size}
+figure:before{content:"";position:absolute;inset:2.5%;border:2px solid}
+.disc{width:85%;position:absolute;left:7.5%;top:7.5%;aspect-ratio:1;border-radius:50%;border:2px solid;background:conic-gradient(from 20deg,#fff0,#fff2 15deg,#fff0 30deg,#fff0 190deg,#fff2 202deg,#fff0 220deg),repeating-radial-gradient(#241c2c 0px 3px,#392b42 4px,#100e20 5px 7px);display:grid;place-items:center;box-shadow:0 4px 0 #15112480}
+.label{width:46%;aspect-ratio:1;position:relative;display:grid;place-items:center;border-radius:50%;background:var(--cut);border:3px solid var(--black);outline:2px dashed var(--cut);outline-offset:5px;animation:spin 9.6s linear infinite;animation-play-state:paused}
+.playing .label{animation-play-state:running}
+.label img{width:68%;image-rendering:pixelated}
+.disc b{position:absolute;top:11%;font-size:3cqw}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.label{animation:none}}
+.tag,.band{font-size:3cqw;position:absolute;left:5%;right:5%;z-index:1}
+.tag{top:4%;display:flex;justify-content:space-between}
+.band{bottom:4%}
+h1{margin:0;position:absolute;top:10%;left:-1%;transform:rotate(-4deg);font:21cqw/.88 poster;color:var(--bone);text-shadow:-.035em .038em var(--red),-.065em .073em var(--black)}
+h1 span{color:var(--gold)}
+#name{position:absolute;right:5%;bottom:9%;font:10cqw/1.1 poster;text-transform:uppercase;color:var(--black);background:var(--bone);box-shadow:-5px 5px var(--black);padding:0 .22em .04em}
+h2{font:clamp(44px,5vw,70px)/.94 poster;margin:0;text-transform:uppercase;color:var(--gold)}
+p{margin:15px 0 22px;text-wrap:pretty}
+#list{display:grid;gap:6px}
+button{cursor:pointer;border:0;background:#30273f;color:inherit;padding:10px 14px;font:26px/1 poster;text-align:left;text-transform:uppercase;min-height:55px}
+button i,button small{font:14px bits}
+button strong{font:inherit;flex:1}
+button[aria-pressed=true]{background:var(--cut);color:var(--black)}
+button:hover{box-shadow:inset 5px 0 var(--gold)}
+button:focus-visible,a:focus-visible{outline:3px solid white;outline-offset:3px}
+.links{margin-top:20px;gap:8px;flex-wrap:wrap}
+.links a{font:23px poster;text-decoration:none;background:var(--gold);color:var(--black);padding:12px 16px;text-transform:uppercase;text-align:center}
+.links a:first-child{flex:1;box-shadow:-3px 4px var(--red)}
+.links a:last-child{background:#30273f;color:var(--bone)}
+#hint{color:#d8bed2;font-size:14px;margin-bottom:0}
+@media(max-width:760px){article{grid-template-columns:1fr;gap:34px;margin:26px 0}figure{width:86%;justify-self:center}main{max-width:500px}header,footer{font-size:12px}button{font-size:23px}button small,button i{font-size:13px}body{padding-top:4px}.links a{font-size:20px}}
+</style>
+<main>
+<header><span>MEGA RAN / LANGUAGE ARTS</span><a id="game" href="Play%20Mega%20Ran.html">Play Encore ↗</a></header>
+<article>
+<figure>
+<div class="tag"><span>Fourfold</span><span>FF • 04</span></div>
+<div class="disc"><div class="label"><b id="num">A1</b><img alt="" id="face"></div></div>
+<h1>BOSS <span>CUTS</span></h1>
+<div id="name" aria-live="polite">Steam Heat</div>
+<div class="band"><span>Gold Kit</span><span>100 BPM</span></div>
+</figure>
+<section>
+<h2>Four beats.<br>Four boss fights.</h2>
+<p>Pick a track to hear the loop. Fight to that beat for six bars. Hold Fire while you move. On beat four a bonus shot finds the boss for one point. Dodge everything in a bar for another.</p>
+<div id="list"></div>
+<div class="links"><a id="fight">Fight Smoke Man</a><a id="save" download>Save WAV</a></div>
+<p id="hint">The WAV carries the fight and the score. In Encore, choose Studio → Beat Match WAV to play it. Press E after the fight to save your reply.</p>
+</section>
+</article>
+<footer><span>Samples by Mega Ran + DN3</span><span>Made in First Press / Fourfold</span></footer>
+</main>
+<audio loop></audio>
+<script>
+const songs=@songs@,audio=document.querySelector('audio'),get=id=>document.getElementById(id);
+let active=-1;
+const layout=['A1','A2','B1','B2'];
+function show(){
+ document.body.classList.toggle('playing',!audio.paused);
+ Array.from(get('list').children).forEach((el,i)=>{
+  el.setAttribute('aria-pressed',i===active);
+  el.querySelector('i').textContent=(i===active&&!audio.paused?'Ⅱ ':'▶ ')+layout[i];
+ });
+}
+function select(i){
+ const s=songs[i];
+ active=i;document.documentElement.style.setProperty('--cut',s.color);
+ get('name').textContent=s.title;get('face').src=s.portrait;get('num').textContent=layout[i];
+ get('fight').textContent='Fight '+s.who+' ↗';get('fight').href=get('game').href+'#beat-'+s.code;
+ get('save').href=s.audio;get('save').download='Boss Cuts - '+s.title+' - '+s.who+'.wav';
+ audio.src=s.audio;show();
+}
+songs.forEach((s,i)=>{
+ const button=document.createElement('button');
+ button.innerHTML='<i></i><strong>'+s.title+'</strong><small>'+s.score+'/12</small>';
+ button.onclick=()=>{
+  if(active===i&&!audio.paused){audio.pause();return}
+  if(i!==active)select(i);
+  audio.play().catch(()=>get('hint').textContent='Open the WAV to hear this loop.');
+ };
+ get('list').append(button)
+});
+audio.onplay=audio.onpause=show;
+window.addEventListener('pagehide',()=>audio.pause());
+select(0);
+</script></html>

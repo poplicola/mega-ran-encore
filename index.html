@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mega Ran in Language Arts • Encore</title>
+<link rel="stylesheet" href="encore.css"></head>
+<body><main>
+<header><strong>MEGA RAN <b> / </b> LANGUAGE ARTS</strong><nav><button id="studioButton" title="Preferences (comma)">Studio</button><button hidden id="style" title="Switch stage art (V)" aria-label="Switch stage art">Original art</button><button id="mute">Mute</button><button id="full">Full screen</button></nav></header>
+<canvas id="canvas" aria-label="Mega Ran in Language Arts. Use arrows to choose, Space to start."></canvas>
+<footer class="keyboardOnly"><span><kbd>← →</kbd>Move</span><span><kbd>↑</kbd>Use</span><span><kbd>Space</kbd>Jump</span><span><kbd>Enter</kbd>Fire</span><span class="dashHint"><kbd>C</kbd>Dash</span><span><kbd>L</kbd>Level up</span><span><kbd>P</kbd>Pause</span></footer>
+<footer class="padOnly"><span>D-pad · Move / Use</span><span>A · Jump</span><span>X · Fire</span><span>RB · Dash</span><span>Y · Level up</span><span>Start · Pause</span></footer>
+<div id="touch"><section>
+<button data-key="38" class="up" aria-label="Up and interact">↑</button>
+<button data-key="37" class="left" aria-label="Left">←</button>
+<button data-key="40" aria-label="Down">↓</button>
+<button data-key="39" aria-label="Right">→</button></section>
+<section><button data-key="27" class="minor">Back</button><button data-key="76" class="minor">LV</button><button data-key="80" class="minor">Pause</button>
+<button data-key="67" class="act">Dash</button><button data-key="13" class="act">Fire</button><button data-key="32" class="act">Jump</button></section></div>
+</main>
+<dialog id="studio" aria-labelledby="studioTitle">
+<form method="dialog">
+<h2 id="studioTitle"><small>MEGA RAN / ENCORE</small>STUDIO</h2>
+<label>Music<output id="musicValue"></output><input type="range" min="0" max="100" id="music"></label>
+<label>Effects<output id="effectsValue"></output><input type="range" min="0" max="100" id="effects"></label>
+<label>Reduce motion<select id="motion"><option value="auto">System</option><option value="on">On</option><option value="off">Off</option></select></label>
+<button id="testBeat" type="button" hidden>Beat check</button>
+<section class="calibration">
+<h2><small>TITLE THEME / 100 BPM</small>BEAT CHECK</h2>
+<div id="timingPads"><i></i><i></i><i></i><i></i></div>
+<button id="tapBeat" type="button">TAP &nbsp; <span id="tapCount"></span></button>
+<p id="tapFeedback" role="status"></p>
+<label>Shot timing<output id="offsetValue"></output><input type="range" id="offset" min="-180" max="180" step="1"></label>
+<div class="calActions"><button type="button" id="again">Retry</button><button type="button" id="zero">Zero</button><button type="button" id="cancelTiming">Cancel</button></div>
+<button id="applyTiming" type="button">Apply</button>
+</section>
+<div id="beatLinkBox" hidden>
+<input id="beatLink" aria-label="Beat Match link" type="text" readonly>
+<button id="copyBeat" type="button">Copy fight link</button>
+</div>
+<section class="saves">
+<h3>Save file</h3>
+<p id="saveNote" role="status"></p>
+<div id="saveActions">
+<input type="file" id="saveFile" accept=".json,application/json" hidden>
+<button type="button" id="exportSave">Export</button>
+<button type="button" id="chooseSave">Import</button>
+<button type="button" id="undoSave" hidden>Undo</button>
+<button type="button" id="acceptSave" hidden>Load save</button>
+<button type="button" id="tour">Tour pass</button>
+<div id="challengeActions">
+<input type="file" id="raceFile" accept=".json,application/json" hidden>
+<input type="file" id="beatFile" accept=".wav,audio/wav" hidden>
+<button type="button" id="chooseBeat">Beat Match WAV</button>
+<button type="button" id="acceptBeat" hidden>Play challenge</button>
+<button type="button" id="race">Race a ghost</button>
+<button type="button" id="share" hidden>Export ghosts</button>
+<button type="button" id="unload" hidden>Drop guest</button>
+</div>
+</div>
+</section>
+<section class="tourPanel">
+<img id="passPreview" alt="Encore Tour Pass">
+<div><button type="button" id="passDownload">Save PNG</button><button type="button" id="passBack">Back to Studio</button></div>
+</section>
+<p id="settingNote"></p>
+<button value="close">Back to game</button>
+</form></dialog>
+<script src="lib/game/cutsnorth.js"></script><script src="lib/game/cutssouth.js"></script><script src="lib/game/cadence.js"></script><script src="lib/game/campaign.js"></script><script src="lib/game/shelf.js"></script><script src="lib/game/bookmark.js"></script><script src="lib/game/case.js"></script><script src="lib/game/soundcheck.js"></script><script src="lib/game/studio.js"></script><script src="lib/game/world.js"></script><script src="lib/game/feel.js"></script><script src="lib/game/poses.js"></script><script src="lib/game/samples.js"></script><script src="lib/game/ghost.js"></script><script src="lib/game/bell.js"></script><script src="lib/game/duet.js"></script><script src="lib/game/encore.js"></script>
+<script src="lib/game/waves.js"></script><script src="lib/game/bank.js"></script><script src="lib/game/goldbank.js"></script><script src="lib/game/plant.js"></script><script src="lib/game/challenge.js"></script><script src="lib/game/tour.js"></script><script src="lib/game/room.js"></script><script src="lib/game/controls.js"></script><script src="lib/game/mixtape.js"></script><script src="lib/game/rhymes.js"></script><script src="lib/game/finale.js"></script><script src="lib/game/shadowscore.js"></script><script src="lib/game/mixdesk.js"></script><script src="lib/impact/impact.js"></script><script src="lib/game/main.js"></script></body></html>

@@ -1,0 +1,32 @@
+# Start each stage with Stage Select in one browser context.
+stage:2 pin:1 l:35 read:1 rj:26 r:21 -:12 shot:mirror-out
+# On v41 this rightward jump and dash lands at x400 y=-30 above the ceiling.
+# Capture before checking that a stationary player is on the visible side.
+stage:4 pin:2 gr:94 rj:23 rd:10 r:8 read:2 r:14 rj:23 rd:10 r:28 -:12 shot:shadow-out to:-:y>=0
+# Smoke, climb upper stairway and use the STOCK door.
+stage:1 pin:3
+gr:130 Jr gr:425 Jr gr:472 Jr gr:610 Jr gr:875 to:f:y>=390&&s gl:747 f:75 gl:686 Jl lfj:24 fj:12 L Jl:25 gl:357 Jl gl:148 f:190 gl:110 f:110 gr:180 f:42 gr:225 Jr Jr Jr gr:382 Jr:24 gr:710
+shot:smoke3 gl:663 Jr gl:660 fj:26 f:2 rfj:26 rf:26 shot:step3
+Jr Jr Jr gr:1090 shot:hall gr:1280 shot:stock gr:1400 -:20 shot:door tap:u -:8 shot:inside
+gl:1370 f:44 rf:36 read:3 wait:2815
+gl:1370 -:10 j:26 -:2 rj:25 r:10 -:16 tap:u -:10
+# Return through the same door, descend normally and jump the seventh-floor shaft.
+pin:4 gl:1090 Jl gl:680
+f:24 gr:710 Jr gr:788 f:45 gr:895 f:90 gl:854 Jl gl:756 Jl Jl gl:645 Jl gl:490 L gl:394 Jl gl:318 Jl:5 gl:164 Jl gl:40 f:84 gr:61 Jr f:45 Jr:23 gr:415 f:53 gr:430 to:rfj:x>=452 f:79 fj:14 f:47 gr:469 Jr Jr to:rfj:x>=714 f:30 gr:729 Jr gr:870 f:83 gl:878
+f:120 gl:853 Jl Jl:22 gl:484 Jl gl:265 lfj:8 lf:31 gl:38 f:88 gr:86 Jr gr:246 Jr gr:482 Jr gr:594 Jr gr:850 shot:mach rj:34 -:20 read:4 gl:844 -:95 shot:smoke-out
+# Laser. Take the left drop below the first stretch and dash below the beams.
+stage:3 pin:5
+gr:176 Jr gr:423 Jr f:40 gr:571 Jr Jr:17 f:37 gr:873 Jr gr:1086 f:43 Jr gr:1199 Jr gr:1306 Jr Jr:19 f:50 gr:1618 Jr:23 gr:1773 Jr:22 f:42 gr:2020 Jr gr:2265 Jr wait:1531 gr:2369 to:f:y>=243 gl:2334 f:56 gl:2222 to:-:y>=960 shot:west ld:10 l:18 -:65 shot:up1
+r:4 -:8 l:2 -:4 r:1 wait:1955 j:26 -:2 j:26 l:10
+j:26 -:2 lj:26 -:24 shot:up4 j:26 -:2 rj:26 r:10 -:10 read:5
+# Drop back, dash right and navigate the lower flashing blocks.
+pin:6 to:r:y>=960 rd:10 r:22 -:60 shot:low1
+gr:2258
+wait:2780 j:26 -:2 rj:26 Lr Jr rj:23 r:2 rj:18
+gr:2708 Jr gr:2876 Jr:25 gr:3119 -:15 shot:below
+# Wall kick off the right wall and steer onto the left flashing block.
+wait:3538 j:26 -:2 j:15 rj:10 r:2 j:17 lj:9 -:22 shot:tree rj:29 r:10 -:12 read:6
+# Walk back down the side passage into the main lower route.
+gl:3116 -:270 shot:after-tree gr:3236 f:50 shot:back-on-route
+# Reload and inspect all six saved reads.
+stage:3 finish
