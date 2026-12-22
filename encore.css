@@ -110,3 +110,8 @@ kbd{border:1px solid #514658;background:#211c2e;box-shadow:0 2px #08070d;border-
 @media(pointer:coarse) and (orientation:landscape){
   .makingBeat main{width:min(calc(100vw - 2 * var(--edge) - 178px),133.33dvh)}
 }
+.pad #studio :focus{outline:3px solid var(--gold);outline-offset:2px}
+.pad #studioTitle::after{content:'↑↓ Choose · ←→ Adjust · A Select · B Back';display:block;font:13px system-ui;color:var(--gold);letter-spacing:0;margin-top:6px}
+.pad #touch{display:none}
+:fullscreen .padOnly{display:none}
+#audioGate{position:fixed;top:5px;left:50%;transform:translateX(-50%);z-index:5;padding:8px 12px;background:var(--gold);color:var(--ink);font:bold 14px system-ui;border-radius:5px}

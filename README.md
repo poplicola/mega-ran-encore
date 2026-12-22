@@ -49,6 +49,21 @@ For a quick introduction press **T** on the title. First Bell teaches five moves
 
 On a phone, try landscape. Tap the words to answer in Rhyme Lab. Tap the book count in the pause menu to open the library.
 
+## Play with a controller
+
+Connect a standard browser gamepad, focus the game and press a direction. The first pad you use takes player one. The game uses Xbox button names. On a PlayStation pad, A/B/X/Y correspond to cross/circle/square/triangle, LB/RB to L1/R1 and Start to Options. If your browser blocks audio, click the game once.
+
+- On the title screen, press Y for First Bell, RB for Make Beats or Start for Studio. In Studio, use up/down to choose a control, left/right to adjust it, A to select and B to close. Browser file pickers may still need a mouse or keyboard.
+- In a stage, hold X or RT while you move. Press Start to pause. In Books or Level Up, A confirms and B goes back.
+- In Make Beats, use the D-pad to move, X to edit, A to play or stop, RB to switch bars, View to change kits and Y to undo. LT clears a bar. Click the left stick for the demo or the right stick to save a WAV. LB opens the boss picker.
+- For Duet, choose Stage Select, highlight Boss Rush and press right before starting. Player two uses A and B on a second pad. If the lead controller disconnects during a fight, the game pauses.
+
+Run the browser input checks with Playwright installed and a local server on port 8173. These tests simulate two gamepads. Set `WEBKIT=1` to use WebKit.
+
+```sh
+URL=http://127.0.0.1:8173/ node tools/playtest/gamepad.cjs
+```
+
 ## Pick a campaign
 
 **V** on the title or Stage Select switches between Encore and Classic. You can also use View on a controller or tap the campaign name. **V** inside a level changes the art.
@@ -94,7 +109,7 @@ You can start at any of these zones from Stage Select. The new paths are optiona
 
 Choose **Make Beats** on the title screen or press **M**. The loop plays bar A, then bar B. The two little strips at the bottom show where you are in the music. You can edit either bar while the other one plays.
 
-1. Try the [2012 game sounds](https://fourfold.co/mega-ran/play/index.html?v=70#beats). Press Play. If you already have a beat, you’ll get your saved sounds. Choose **Game Sounds** if you’re on Synth.
+1. Try the [2012 game sounds](https://fourfold.co/mega-ran/play/index.html?v=71#beats). Press Play. If you already have a beat, you’ll get your saved sounds. Choose **Game Sounds** if you’re on Synth.
 2. Tap **Jump** on the left to hear it. In that row, tap an empty square to add a jump. Tap it again to remove it. With a keyboard, move with the arrows and press Enter.
 3. Choose **Edit B** to change the second half. **Undo** brings back the last change, even after you clear a bar.
 4. Choose **Fight to Your Beat** in Encore. The first hits in the bottom three rows set the order of the attacks. **Save WAV** in the editor gives you the music. To send someone a playable challenge, save the WAV from your score screen after the fight.
